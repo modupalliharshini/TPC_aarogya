@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Aarogya Yoga</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Get in touch with Aarogya Yoga in New York. Find our map location, phone number, operating hours, and send us a message for class bookings.">
+    <meta name="keywords" content="contact yoga studio, yoga location, book yoga class, new york yoga map">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Contact Us | Aarogya Yoga">
+    <meta property="og:description" content="Reach out to us for class schedules, memberships, or studio rental. View our location map and business hours.">
+    <meta property="og:image" content="assets/images/class_3.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Styles & Fonts -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-link" id="logo-link">
+                <span class="logo-text">aarogya yoga</span>
+            </a>
+            
+            <nav class="site-navigation" aria-label="Main Navigation">
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+                    <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
+                    <li><a href="classes.html" class="nav-link" id="nav-classes">Classes</a></li>
+                    <li><a href="testimonials.html" class="nav-link" id="nav-testimonials">Testimonials</a></li>
+                    <li><a href="contact.html" class="nav-link active" id="nav-contact">Contact Us</a></li>
+                    <li class="mobile-only"><a href="tel:+11234567890" class="btn btn-primary" style="width: 100%;"><i class="fa-solid fa-phone"></i> Call Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="tel:+11234567890" class="header-phone" id="header-phone-btn">
+                    <i class="fa-solid fa-phone"></i> +1 123 456 78 90
+                </a>
+                <button class="hamburger-toggle" id="hamburger-toggle" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        
+        <!-- INNER HERO SECTION -->
+        <section class="inner-hero" id="contact-hero">
+            <div class="container inner-hero-content">
+                <h6>Reach Out To Us</h6>
+                <h1>Get In Touch</h1>
+                <div class="decorative-divider" style="margin: 1.5rem auto 0 auto;"></div>
+                <p>Have questions about classes, workshops, or membership packages? Send us a message, call, or visit our studio in New York. We'd love to hear from you.</p>
+            </div>
+        </section>
+
+        <!-- CONTACT DETAILS & FORM ROW -->
+        <section class="section section-light" id="contact-details">
+            <div class="container contact-grid">
+                
+                <div class="contact-info-block">
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="contact-item-details">
+                            <h5>Our Studio Location</h5>
+                            <p>123 5th Avenue, New York, NY 12004, USA</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="contact-item-details">
+                            <h5>Direct Phone</h5>
+                            <p>+1 123 456 78 90</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="contact-item-details">
+                            <h5>Email Address</h5>
+                            <p><a href="mailto:info@aarogyayoga.com">info@aarogyayoga.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon" aria-hidden="true">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div class="contact-item-details">
+                            <h5>Operating Hours</h5>
+                            <p>Monday - Friday: 6:30 AM - 8:30 PM<br>Saturday - Sunday: 8:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h3 style="margin-bottom: 1.5rem;">Send a Message</h3>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="e.g. John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="e.g. john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group form-full-width">
+                            <label for="contact-subject">Select Subject</label>
+                            <select id="contact-subject" class="form-control" required style="cursor: pointer;">
+                                <option value="booking">Book an Appointment</option>
+                                <option value="membership">Membership Inquiries</option>
+                                <option value="private">Private Yoga Sessions</option>
+                                <option value="workshop">Workshops & Events</option>
+                                <option value="other">General Question</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group form-full-width">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        
+                        <div class="form-full-width" style="margin-top: 1rem;">
+                            <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="width: 100%;">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- MAP SECTION -->
+        <section class="section section-cream" style="padding-top: 0;" id="studio-map">
+            <div class="container">
+                <h6>Location Map</h6>
+                <h2>Find Us On Map</h2>
+                <div class="decorative-divider" style="margin-top: 1.5rem; margin-bottom: 3rem;"></div>
+                
+                <div class="map-container">
+                    <!-- Clean, secure embed map using OpenStreetMap iframe -->
+                    <iframe 
+                        title="Aarogya Yoga Studio Location Map"
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-74.00160789489748%2C40.73812836233075%2C-73.98774623870851%2C40.7483321528646&amp;layer=mapnik&amp;marker=40.74323117565431%2C-73.994677066803" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER AREA -->
+    <footer class="site-footer" id="colophon">
+        <div class="container footer-top">
+            <div class="footer-col">
+                <h4>YOGA STYLE</h4>
+                <ul class="footer-menu">
+                    <li><a href="classes.html" class="footer-menu-link">Anusara</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Ashtanga</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Bikram</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Hatha</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>YOGA TYPE</h4>
+                <ul class="footer-menu">
+                    <li><a href="classes.html" class="footer-menu-link">Hot Yoga</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Iyengar</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Restorative</a></li>
+                    <li><a href="classes.html" class="footer-menu-link">Vinyasa</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col" style="text-align: center;">
+                <span class="logo-text" style="color: var(--dark);">aarogya yoga</span>
+                <p class="footer-about-text">A serene space dedicated to guiding individuals through holistic paths of health, strength, and deep meditation.</p>
+                <ul class="footer-social-row" style="justify-content: center;">
+                    <li><a href="#" class="footer-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" class="footer-social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#" class="footer-social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col" style="padding-left: 20px;">
+                <h4>CONTACT INFO</h4>
+                <div class="footer-contact-info">
+                    <p>123 5th Avenue, New York,<br>NY 12004, USA.</p>
+                    <p>+1 123 456 78 90</p>
+                    <p><a href="mailto:info@aarogyayoga.com">info@aarogyayoga.com</a></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <div class="footer-copyright">
+                <p>Copyright &copy; 2026 Aarogya Yoga. All Rights Reserved.</p>
+            </div>
+            <div class="footer-powered">
+                <p>Powered by Aarogya Yoga</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
